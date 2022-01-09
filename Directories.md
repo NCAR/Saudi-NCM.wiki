@@ -1,10 +1,10 @@
 ### There are several key directories that are used on the project
 ### our project is k1206
 
- * Most of our directories start in 
+ * ####Most of our directories start in 
    * /lustre/project/k1206
 
- * Input Data
+ * **Input Data**
    * /lustre/project/k1206/datainput 
 
  * Needed libraries
