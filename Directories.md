@@ -17,8 +17,8 @@
    * /lustre/project/k1206/x_fisherh/GMODJOBS/GWPME
 
  * WRF running directory and output
-  * /lustre/project/k1206/x_fisherh/cycles/GWPME/GRM
+   * /lustre/project/k1206/x_fisherh/cycles/GWPME/GRM
 
  * Output distribution staging
-  * /lustre/project/k1206/x_fisherh/distrib
+   * /lustre/project/k1206/x_fisherh/distrib
 
