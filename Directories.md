@@ -2,10 +2,10 @@
 ### our project is k1206
 
  * Most of our directories start in 
- * /lustre/project/k1206
+ * * /lustre/project/k1206
 
  * Input Data
- * /lustre/project/k1206/datainput 
+ *  * /lustre/project/k1206/datainput 
 
  * Needed libraries
  * /lustre/project/k1206/opt
