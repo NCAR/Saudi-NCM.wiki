@@ -1,0 +1,1 @@
+The web images directory /scratch/x_fisherh/cycles/GWPME/GRM/web  contains all of the gif and png images that are created from each forecast hour
