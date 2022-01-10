@@ -1,1 +1,1 @@
-Welcome to the GAMEP wiki!
+[Description of the System](https://github.com/NCAR/GAMEP/wiki/System-Documentation)
