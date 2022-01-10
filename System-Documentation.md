@@ -4,7 +4,7 @@
     * shaheen.hpc.kaust.edu.sa
   * ## [Directories](https://github.com/NCAR/GAMEP/wiki/Directories)
   * ## Parts of the system
-    * ### Input Data
+    * ### [Input Data](https://github.com/NCAR/GAMEP/wiki/Input_Data)
     * ### [Cycles directory](https://github.com/NCAR/GAMEP/wiki/Cycles)
     * ### [Distribution directory](https://github.com/NCAR/GAMEP/wiki/Data Distribution)
     * ### [Web images directory](https://github.com/NCAR/GAMEP/wiki/Web Images)
