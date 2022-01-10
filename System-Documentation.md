@@ -5,8 +5,8 @@
   * ## [Directories](https://github.com/NCAR/GAMEP/wiki/Directories)
   * ## Parts of the system
     * ### Input Data
-    * ### Cycles directory
-    * ### Distribution directory
-    * ### Web images directory
-    * ### Logging
+    * ### [Cycles directory](https://github.com/NCAR/GAMEP/wiki/Cycles)
+    * ### [Distribution directory](https://github.com/NCAR/GAMEP/wiki/Data Distribution)
+    * ### [Web images directory](https://github.com/NCAR/GAMEP/wiki/Web Images)
+    * ### [Logging](https://github.com/NCAR/GAMEP/wiki/Logs)
     * ### [Crontab](https://github.com/NCAR/GAMEP/wiki/Crontab)
