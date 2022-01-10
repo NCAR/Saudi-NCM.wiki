@@ -1,0 +1,1 @@
+The /lustre/project/k1206/x_fisherh/distrib directory contains all of the output that is transferred to other machines
