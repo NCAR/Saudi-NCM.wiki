@@ -3,6 +3,7 @@
     * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
     * shaheen.hpc.kaust.edu.sa
   * ## [Directories](https://github.com/NCAR/GAMEP/wiki/Directories)
+  * ## [Data Flow Diagram](https://github.com/NCAR/GAMEP/wiki/Data-Flow-Diagram)
   * ## Parts of the system
     * ### [Input Data](https://github.com/NCAR/GAMEP/wiki/Input-Data)
     * ### [Cycles directory](https://github.com/NCAR/GAMEP/wiki/Cycles)
