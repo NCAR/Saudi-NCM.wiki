@@ -1,4 +1,5 @@
-# This is a description of the NCM system currently running on Shaheen
+## This is a description of the NCM system currently running on Shaheen
+  * ## Getting Started
   * ## Operational Cluster 
     * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
     * shaheen.hpc.kaust.edu.sa
