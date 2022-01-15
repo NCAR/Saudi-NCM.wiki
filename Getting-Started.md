@@ -7,3 +7,17 @@
   * ls
   * There should be multiple directories EXECUTABLE_ARCHIVE is where the compiled code lives
 * Logs
+  * Logs in GMODJOBS
+  * Logs in cycles/<-timestamp->
+  * Logs in datlog
+  * Logs in postprocs
+* Cycles
+  * Look in a timestamp directory
+* Cycles/postprocs
+* Distrib
+* GMODJOBS
+* git
+* datbin
+* DUST model
+* web server?
+* data server?
