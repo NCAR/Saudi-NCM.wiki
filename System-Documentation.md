@@ -5,7 +5,7 @@
     * shaheen.hpc.kaust.edu.sa
   * ## [Directories](https://github.com/NCAR/Saudi-NCM/wiki/Directories)
   * ## [Data Flow Diagram](https://github.com/NCAR/Saudi-NCM/wiki/Data-Flow-Diagram)
-  * ## [Domain Sizes and physics parameters](https://github.com/NCAR/Saudi-NCM/Model-Configuration)
+  * ## [Domain Sizes and physics parameters](https://github.com/NCAR/Saudi-NCM/wiki/Model-Configuration)
   * ## Parts of the system
     * ### [Input Data](https://github.com/NCAR/Saudi-NCM/wiki/Input-Data)
     * ### [Cycles directory](https://github.com/NCAR/Saudi-NCM/wiki/Cycles)
