@@ -3,6 +3,8 @@
   * ## Operational Cluster 
     * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
     * shaheen.hpc.kaust.edu.sa
+    * Command to see the current shaheen queue
+      * squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k1206
   * ## [Directories](https://github.com/NCAR/Saudi-NCM/wiki/Directories)
   * ## [Data Flow Diagram](https://github.com/NCAR/Saudi-NCM/wiki/Data-Flow-Diagram)
   * ## [Domain Sizes and physics parameters](https://github.com/NCAR/Saudi-NCM/wiki/Model-Configuration)
