@@ -1,0 +1,3 @@
+The graphical display team has developed the mobile application (app) technology to display and interact with NCM forecast products.  The team has installed the App software on an Android and Apple iOS system.  During the past month, the team continues to work on improving the App performance.  Access to the iOS version can be accomplished using the Apple Test Flight software: https://developer.apple.com/testflight/ on an Apple device.  Users can email PI Kucera (pkucera@ucar.edu) to link the NCM App to their device.
+
+Additionally, the app for Android is available for testing and is located at the link: https://drive.google.com/file/d/1SHS6DMLIBfA8At4CKb1-ELlRbLFwp-bx/view?usp=sharing.
