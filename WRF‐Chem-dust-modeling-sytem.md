@@ -147,9 +147,7 @@ The subsetted files are located under:
 #!/bin/bash
 
 10 18 * * * sh /scratch/project/k1206/Dust_realtime/WPS00Z/submit_run_wps.sh
-
 #15 18 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_00.sh
-
 50 18 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z/submit_run_real_wrf.sh
 
 
