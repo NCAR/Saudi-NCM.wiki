@@ -24,3 +24,6 @@ B: ECMWF-driven WRF-Chem domain:
 1. One domains: 6 km
 
 2. Domain 1 at 6-km resolution: 991 (East-West) x 601 (North-South)
+
+![NCM_WRFChem_domain1_ECMWF](https://github.com/NCAR/Saudi-NCM/assets/43864416/dca6757a-4d6c-48ef-a1bd-4354c81d96bd)
+![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/2e813a36-1988-41e3-8269-9bf2bc8ea4c3)
