@@ -104,3 +104,36 @@ The WRF-Chem run output files are huge files with lots of variables. The purpose
 3) subset_variables_D01_ECMWF00Z_realtime.ncl, located under /scratch/project/k1206/Dust_realtime/plots.ECMWF, for the 00Z ECMWF-drive WRF-Chem run output, called by subset_00.sh.
 
 The NCL script does the following: 1) opens each of the hourly WRF-Chem output files, 2) reads in optical thickness variables, 3) reads in extinction coefficient variables, 4) reads in dust mixing ratio variables, 5) reads in dust loading variables, 6) reads in dust dry deposition variables, 7) reads in dust wet deposition variables, 8) reads in inverse air density variable, 9) computes dust concentrations using dust mixing radio and inverse air density, 10) outputs optical thickness, extinction coefficient, dust loading, dust dry deposition, dust wet deposition and dust concentration in a new file.
+
+In each of the subsetted files, the following dust variables are included:
+1) TAUAER1(Time, bottom_top, south_north, west_east): bin 1 layer optical thickness
+2) TAUAER2(Time, bottom_top, south_north, west_east): bin 2 layer optical thickness
+3) TAUAER3(Time, bottom_top, south_north, west_east): bin 3 layer optical thickness
+4) TAUAER4(Time, bottom_top, south_north, west_east): bin 4 layer optical thickness"
+5) EXTAER1(Time, bottom_top, south_north, west_east): bin 1 layer extinction coef
+6) EXTAER2(Time, bottom_top, south_north, west_east): bin 2 layer extinction coef
+7) EXTAER3(Time, bottom_top, south_north, west_east): bin 3 layer extinction coef
+8) EXTAER4(Time, bottom_top, south_north, west_east): bin 4 layer extinction coef
+9) DUSTLOAD_1(Time, south_north, west_east): dust loading for size 1
+10) DUSTLOAD_2(Time, south_north, west_east): dust loading for size 2
+11) DUSTLOAD_3(Time, south_north, west_east): dust loading for size 3
+12) DUSTLOAD_4(Time, south_north, west_east): dust loading for size 4
+13) DUSTLOAD_5(Time, south_north, west_east): total dust loading
+14) DRYDEP_1(Time, south_north, west_east): dust dry deposition for size 1
+15) DRYDEP_2(Time, south_north, west_east): dust dry deposition for size 2
+16) DRYDEP_3(Time, south_north, west_east): dust dry deposition for size 3
+17) DRYDEP_4(Time, south_north, west_east): dust dry deposition for size 4
+18) DRYDEP_5(Time, south_north, west_east): dust dry deposition for size 5
+19) WETDEP_1(Time, south_north, west_east): dust wet deposition for size 1
+20) WETDEP_2(Time, south_north, west_east): dust wet deposition for size 2"
+21) WETDEP_3(Time, south_north, west_east): dust wet deposition for size 3
+22) WETDEP_4(Time, south_north, west_east): dust wet deposition for size 4"
+22) WETDEP_5(Time, south_north, west_east): dust wet deposition for size 5
+23) DUSTCONCENTRATION_1(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 1
+24) DUSTCONCENTRATION_2(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 2
+
+25) DUSTCONCENTRATION_3(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 3
+
+26) DUSTCONCENTRATION_4(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 4
+
+27) DUSTCONCENTRATION_5(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 5
