@@ -1,1 +1,14 @@
-WRF-Chem dust modeling system
+This is a brief description of the WRF-Chem model domains and the locations of the operational runs on Shaheen.
+
+NCM WRF-Chem model domains
+
+We use two different kinds of domains for the GFS-driven WRF-Chem runs and the ECMWF-driven WRF-Chem runs, respectively, due to the differences in the input data resolution: GFS is at 0.5-degree (~50 km) resolution and ECMWF is at 9-km resolution. We don't use the 0.25-degree resolution GFS data since downloading this higher-resolution dataset on Shaheen takes a long time to complete which is not practical for operational runs.
+
+A: GFS-driven WRF-Chem nested domains:
+
+Two domains: 18 km and 6 km
+
+Domain 1 at 18-km resolution: 397 (East-West) x 259 (North-South)
+
+Domain 2 at 6-km resolution: 991 (East-West) x 601 (North-South)
+
