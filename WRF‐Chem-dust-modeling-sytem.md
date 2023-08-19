@@ -1,3 +1,5 @@
+
+![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/c375cee6-d281-41e4-b491-5004b6722702)
 This is a brief description of the WRF-Chem model domains and the locations of the operational runs on Shaheen.
 
 NCM WRF-Chem model domains
