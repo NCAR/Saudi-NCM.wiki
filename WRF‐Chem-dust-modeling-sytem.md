@@ -98,4 +98,7 @@ The run script does the following: 1) backs up the previous run output, 2) creat
 
 ### Subsetting of the WRF-Chem run output to obtain the dust variables only
 
-The WRF-Chem run output files are huge files with lots of variables. The purpose of the subsetting of the WRF-Chem run output is to write out the dust variables only. 
+The WRF-Chem run output files are huge files with lots of variables. The purpose of the subsetting of the WRF-Chem run output is to write out the dust variables only. The subsetting is done by a NCL (NCAR Command Language) script. The NCL and the locations are:
+1) subset_variables_D02_GFS00Z_realtime.ncl located under /scratch/project/k1206/Dust_realtime/plots.GFS for the 00Z GFS-drive WRF-Chem run output, called by subset_00.sh;
+2) subset_variables_D02_GFS12Z_realtime.ncl located under /scratch/project/k1206/Dust_realtime/plots.GFS for the 12Z GFS-drive WRF-Chem run output, called by subset_12.sh;
+3) subset_variables_D01_ECMWF00Z_realtime.ncl located under /scratch/project/k1206/Dust_realtime/plots.ECMWF for the 00Z ECMWF-drive WRF-Chem run output, called by subset_00.sh.
