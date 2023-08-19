@@ -1,5 +1,4 @@
 
-![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/c375cee6-d281-41e4-b491-5004b6722702)
 This is a brief description of the WRF-Chem model domains and the locations of the operational runs on Shaheen.
 
 NCM WRF-Chem model domains
@@ -14,3 +13,4 @@ A: GFS-driven WRF-Chem nested domains:
 
 3. Domain 2 at 6-km resolution: 991 (East-West) x 601 (North-South)
 
+![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/43b4c1bf-a5d1-4cff-a0ed-c5e34d061f18)
