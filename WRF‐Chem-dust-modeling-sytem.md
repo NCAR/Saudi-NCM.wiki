@@ -32,3 +32,7 @@ B: ECMWF-driven WRF-Chem domain:
 ## NCM WRF-Chem emissions
 
 The anthropogenic emissions data are needed for running the aerosol module GOCART (Goddard Chemistry Aerosol Radiation and Transport) within the WRF-Chem model. Figure 3 shows the emissions data for the GFS-driven WRF-Chem Domain 2 (The ECMWF-driven WRF-Chem Domain 1 is similar to the GFS-driven WRF-Chem Domain 2). Clearly, elevated emissions are located over the populated areas and industrial zones.
+
+![E_SO2_BC_OC_PM25_d02](https://github.com/NCAR/Saudi-NCM/assets/43864416/1a336bf9-41f5-40fd-890a-7292b940ccc9)
+![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/80f5ec94-b56b-4710-88f9-4afeb0a98d12)
+
