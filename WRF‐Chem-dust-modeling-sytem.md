@@ -61,7 +61,7 @@ The run script is: runreal_runwrf_realtime.sh
 The script that submits the run script in crontab is: submit_run_real_wrf.sh
 The namelist.input template is: namelist.input-realtime-bak
 The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
-The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
+The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe and if successful, 6) runs the subsetting job of the WRF-Chem run output. 
 
 ### 12Z GFS-driven WRF-Chem run
 
@@ -77,7 +77,7 @@ The run script is: runreal_runwrf_realtime.sh
 The script that submits the run script in crontab is: submit_run_real_wrf.sh
 The namelist.input template is: namelist.input-realtime-bak
 The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
-The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
+The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe and if successful, 6) runs the subsetting job of the WRF-Chem run output. 
 
 ### 00Z ECMWF-driven WRF-Chem run
 
@@ -94,6 +94,8 @@ The run script is: runreal_runwrf_realtime.sh
 The script that submits the run script in crontab is: submit_run_real_wrf.sh
 The namelist.input template is: namelist.input-realtime-bak
 The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
-The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
+The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe and if successful, 6) runs the subsetting job of the WRF-Chem run output. 
 
-### Subsetting of the WRF-Chem run output to obtain the dust variables
+### Subsetting of the WRF-Chem run output to obtain the dust variables only
+
+The WRF-Chem run output files are huge files with lots of variables. The purpose of the subsetting of the WRF-Chem run output is to write out the dust variables only. 
