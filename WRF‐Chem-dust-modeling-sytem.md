@@ -6,9 +6,9 @@ We use two different kinds of domains for the GFS-driven WRF-Chem runs and the E
 
 A: GFS-driven WRF-Chem nested domains:
 
-Two domains: 18 km and 6 km
+1. Two domains: 18 km and 6 km
 
-Domain 1 at 18-km resolution: 397 (East-West) x 259 (North-South)
+2. Domain 1 at 18-km resolution: 397 (East-West) x 259 (North-South)
 
-Domain 2 at 6-km resolution: 991 (East-West) x 601 (North-South)
+3. Domain 2 at 6-km resolution: 991 (East-West) x 601 (North-South)
 
