@@ -5,6 +5,8 @@ This is a brief description of the WRF-Chem model domains and the locations of t
 
 We use two different kinds of domains for the GFS-driven runs and the ECMWF-driven runs, respectively, due to the differences in the input data resolution: GFS is at 0.5-degree (~50 km) resolution and ECMWF is at 9-km resolution. We don't use the 0.25-degree resolution GFS data since downloading this higher-resolution dataset on Shaheen takes a long time to complete, which is not practical for operational runs.
 
+The WRF-Chem model domains are different from the WRF domains since for Saudi Arabia the dust transport from the Northern Africa and from Iraq, Iran et al. are important and these areas need to be included in the model domains.
+
 A: GFS-driven WRF-Chem nested domains:
 
 1. Two domains: 18 km and 6 km
