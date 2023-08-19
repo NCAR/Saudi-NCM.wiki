@@ -12,10 +12,8 @@ A: GFS-driven WRF-Chem nested domains:
 2. Domain 1 at 18-km resolution: 397 (East-West) x 259 (North-South)
 
 3. Domain 2 at 6-km resolution: 991 (East-West) x 601 (North-South)
-
 ![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/43b4c1bf-a5d1-4cff-a0ed-c5e34d061f18)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/f7f16b2b-6ee0-4b90-b385-b3e9236b83cb)
-
 ![NCM_WRFChem_domain2_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/702e5e2c-0070-47c6-b824-2d4f2f5d580d)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/7293e3b3-fed0-4fa8-9754-c752bbebe3f5)
 
@@ -24,6 +22,5 @@ B: ECMWF-driven WRF-Chem domain:
 1. One domains: 6 km
 
 2. Domain 1 at 6-km resolution: 991 (East-West) x 601 (North-South)
-
 ![NCM_WRFChem_domain1_ECMWF](https://github.com/NCAR/Saudi-NCM/assets/43864416/dca6757a-4d6c-48ef-a1bd-4354c81d96bd)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/2e813a36-1988-41e3-8269-9bf2bc8ea4c3)
