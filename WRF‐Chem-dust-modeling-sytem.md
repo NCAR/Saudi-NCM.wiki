@@ -109,7 +109,7 @@ In each of the subsetted files, the following dust variables are included:
 1) TAUAER1(Time, bottom_top, south_north, west_east): bin 1 layer optical thickness
 2) TAUAER2(Time, bottom_top, south_north, west_east): bin 2 layer optical thickness
 3) TAUAER3(Time, bottom_top, south_north, west_east): bin 3 layer optical thickness
-4) TAUAER4(Time, bottom_top, south_north, west_east): bin 4 layer optical thickness"
+4) TAUAER4(Time, bottom_top, south_north, west_east): bin 4 layer optical thickness
 5) EXTAER1(Time, bottom_top, south_north, west_east): bin 1 layer extinction coef
 6) EXTAER2(Time, bottom_top, south_north, west_east): bin 2 layer extinction coef
 7) EXTAER3(Time, bottom_top, south_north, west_east): bin 3 layer extinction coef
@@ -125,9 +125,9 @@ In each of the subsetted files, the following dust variables are included:
 17) DRYDEP_4(Time, south_north, west_east): dust dry deposition for size 4
 18) DRYDEP_5(Time, south_north, west_east): dust dry deposition for size 5
 19) WETDEP_1(Time, south_north, west_east): dust wet deposition for size 1
-20) WETDEP_2(Time, south_north, west_east): dust wet deposition for size 2"
+20) WETDEP_2(Time, south_north, west_east): dust wet deposition for size 2
 21) WETDEP_3(Time, south_north, west_east): dust wet deposition for size 3
-22) WETDEP_4(Time, south_north, west_east): dust wet deposition for size 4"
+22) WETDEP_4(Time, south_north, west_east): dust wet deposition for size 4
 22) WETDEP_5(Time, south_north, west_east): dust wet deposition for size 5
 23) DUSTCONCENTRATION_1(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 1
 24) DUSTCONCENTRATION_2(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 2
