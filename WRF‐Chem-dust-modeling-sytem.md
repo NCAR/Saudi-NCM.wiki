@@ -3,7 +3,7 @@ This is a brief description of the WRF-Chem model domains and the locations of t
 
 NCM WRF-Chem model domains
 
-We use two different kinds of domains for the GFS-driven WRF-Chem runs and the ECMWF-driven WRF-Chem runs, respectively, due to the differences in the input data resolution: GFS is at 0.5-degree (~50 km) resolution and ECMWF is at 9-km resolution. We don't use the 0.25-degree resolution GFS data since downloading this higher-resolution dataset on Shaheen takes a long time to complete which is not practical for operational runs.
+We use two different kinds of domains for the GFS-driven runs and the ECMWF-driven runs, respectively, due to the differences in the input data resolution: GFS is at 0.5-degree (~50 km) resolution and ECMWF is at 9-km resolution. We don't use the 0.25-degree resolution GFS data since downloading this higher-resolution dataset on Shaheen takes a long time to complete, which is not practical for operational runs.
 
 A: GFS-driven WRF-Chem nested domains:
 
@@ -18,3 +18,9 @@ A: GFS-driven WRF-Chem nested domains:
 
 ![NCM_WRFChem_domain2_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/702e5e2c-0070-47c6-b824-2d4f2f5d580d)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/7293e3b3-fed0-4fa8-9754-c752bbebe3f5)
+
+B: ECMWF-driven WRF-Chem domain:
+
+1. One domains: 6 km
+
+2. Domain 1 at 6-km resolution: 991 (East-West) x 601 (North-South)
