@@ -143,3 +143,20 @@ The subsetted files are located under:
 2) 12Z GFS-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z/YYYYMMDD12.subset
 3) 00Z ECMWF-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/YYYYMMDD00.subset
 
+## Crontab entries for launching the operational WRF-Chem runs
+#!/bin/bash
+10 18 * * * sh /scratch/project/k1206/Dust_realtime/WPS00Z/submit_run_wps.sh
+#15 18 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_00.sh &> /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_00.log
+50 18 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF00Z/submit_run_real_wrf.log
+
+10 08 * * * sh /scratch/project/k1206/Dust_realtime/WPS12Z/submit_run_wps.sh
+#15 08 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_12.sh &> /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_12.log
+50 08 * * * sh /scratch/project/k1206/Dust_realtime/WRF12Z/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF12Z/submit_run_real_wrf.log
+
+#30 19 * * * sh /scratch/project/k1206/Dust_realtime/WPS12Z.ECMWF/submit_run_wps.sh
+#35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_12.sh &> /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_12.log
+#00 20 * * * sh /scratch/project/k1206/Dust_realtime/WRF12Z.ECMWF/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF12Z.ECMWF/submit_run_real_wrf.log
+
+30 19 * * * sh /scratch/project/k1206/Dust_realtime/WPS00Z.ECMWF/submit_run_wps.sh
+#35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.sh &> /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.log
+00 20 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/submit_run_real_wrf.log
