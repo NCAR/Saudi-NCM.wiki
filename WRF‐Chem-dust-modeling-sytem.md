@@ -152,14 +152,16 @@ The subsetted files are located under:
 
 50 18 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z/submit_run_real_wrf.sh
 
-10 08 * * * sh /scratch/project/k1206/Dust_realtime/WPS12Z/submit_run_wps.sh
-#15 08 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_12.sh &> /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_12.log
-50 08 * * * sh /scratch/project/k1206/Dust_realtime/WRF12Z/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF12Z/submit_run_real_wrf.log
 
-#30 19 * * * sh /scratch/project/k1206/Dust_realtime/WPS12Z.ECMWF/submit_run_wps.sh
-#35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_12.sh &> /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_12.log
-#00 20 * * * sh /scratch/project/k1206/Dust_realtime/WRF12Z.ECMWF/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF12Z.ECMWF/submit_run_real_wrf.log
+10 08 * * * sh /scratch/project/k1206/Dust_realtime/WPS12Z/submit_run_wps.sh
+
+#15 08 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_12.sh 
+
+50 08 * * * sh /scratch/project/k1206/Dust_realtime/WRF12Z/submit_run_real_wrf.sh 
+
 
 30 19 * * * sh /scratch/project/k1206/Dust_realtime/WPS00Z.ECMWF/submit_run_wps.sh
-#35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.sh &> /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.log
-00 20 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/submit_run_real_wrf.sh &> /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/submit_run_real_wrf.log
+
+#35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.sh 
+
+00 20 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/submit_run_real_wrf.sh
