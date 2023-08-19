@@ -36,7 +36,7 @@ The anthropogenic emissions data are needed for running the aerosol module GOCAR
 ![E_SO2_BC_OC_PM25_d02](https://github.com/NCAR/Saudi-NCM/assets/43864416/1a336bf9-41f5-40fd-890a-7292b940ccc9)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/94cec87b-600e-4e59-a397-c51f5f2f7e5a)
 
-The background emissions data for OH (hydroxyl radical), H2O2 (hydrogen peroxide), NO3 (nitrate) and DMS (dimethyl sulfide) are also needed for running GOCART within the WRF-Chem model.
+The background emissions data for OH (hydroxyl radical), H2O2 (hydrogen peroxide), NO3 (nitrate) and DMS (dimethyl sulfide) are also needed for running GOCART within the WRF-Chem model. Figure 5 shows the background emissions data.
 
 ![E_gocart_bg_d02](https://github.com/NCAR/Saudi-NCM/assets/43864416/10eb095c-6b87-46aa-a87a-9bcbc3b93ef5)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/25a6679f-5b7c-4620-8614-5c701cb022e1)
