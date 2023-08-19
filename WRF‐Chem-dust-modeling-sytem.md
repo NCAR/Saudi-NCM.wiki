@@ -44,6 +44,8 @@ The background emissions data for OH (hydroxyl radical), H2O2 (hydrogen peroxide
 ## Operational WRF-Chem runs
 
 There are three operational WRF-Chem runs on Shaheen each day, driven by the GFS data at 00Z, GFS data at 12Z and ECMWF data at 00Z, respectively. The GFS data are available 90% of the time but the ECMWF data are not available most of the time. The locations of the operational WRF-Chem runs on Shaheen are described in the following.
+Location of the input 00Z and 12Z GFS data files is: /project/k1206/datainput/gfs4
+Location of the input 00Z ECMWF data files is: /project/k1206/datainput/ecmwf
 
 ### 00Z GFS-driven WRF-Chem run
 
