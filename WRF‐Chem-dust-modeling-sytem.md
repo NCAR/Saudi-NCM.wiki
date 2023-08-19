@@ -137,3 +137,9 @@ In each of the subsetted files, the following dust variables are included:
 26) DUSTCONCENTRATION_4(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 4
 
 27) DUSTCONCENTRATION_5(Time, bottom_top, south_north, west_east): dust concentration: dust size bin 5
+
+The subsetted files are located under:
+1) 00Z GFS-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z/YYYYMMDD00.subset
+2) 12Z GFS-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z/YYYYMMDD12.subset
+3) 00Z ECMWF-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/YYYYMMDD00.subset
+
