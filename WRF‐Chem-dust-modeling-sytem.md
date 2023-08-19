@@ -165,3 +165,7 @@ The subsetted files are located under:
 #35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.sh 
 
 00 20 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/submit_run_real_wrf.sh
+
+The 00Z GFS-driven WPS and WRF runs are launched at 18:10 LST and 18:50 LST, respectively.
+The 12Z GFS-driven WPS and WRF runs are launched at 08:10 LST and 08:50 LST, respectively.
+The 00Z ECMWF-driven WPS and WRF runs are launched at 19:30 LST and 20:00 LST, respectively.
