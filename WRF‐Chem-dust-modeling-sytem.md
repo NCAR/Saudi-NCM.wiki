@@ -96,4 +96,4 @@ The namelist.input template is: namelist.input-realtime-bak
 The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
 The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
 
-## Subsetting of the WRF-Chem run output to obtain the dust variables
+### Subsetting of the WRF-Chem run output to obtain the dust variables
