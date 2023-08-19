@@ -60,3 +60,36 @@ The script that submits the run script in crontab is: submit_run_real_wrf.sh
 The namelist.input template is: namelist.input-realtime-bak
 The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
 The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
+
+### 12Z GFS-driven WRF-Chem run
+
+1. WPS run: /scratch/project/k1206/Dust_realtime/WPS12Z
+The run script is: runwps_all_realtime.sh
+The script that submits the run script in crontab is: submit_run_wps.sh
+The namelist.wps template is: namelist-realtime.wps-bak
+The start date and the end date of the simulations in the namelist.wps template are dynamically added by the run script.
+The run script does the following: 1) creates the needed namelist.wps file, 2) links the input 12Z GFS files in this run directory, 3) runs ungrib.exe and if successful, 4) runs metgrid.exe.
+
+2. WRF run: /scratch/project/k1206/Dust_realtime/WRF12Z
+The run script is: runreal_runwrf_realtime.sh
+The script that submits the run script in crontab is: submit_run_real_wrf.sh
+The namelist.input template is: namelist.input-realtime-bak
+The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
+The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
+
+### 00Z ECMWF-driven WRF-Chem run
+
+1. WPS run: /scratch/project/k1206/Dust_realtime/WPS00Z.ECMWF
+The run script is: runwps_all_realtime.sh
+The script that submits the run script in crontab is: submit_run_wps.sh
+The namelist.wps template is: namelist-realtime.wps-bak
+The start date and the end date of the simulations in the namelist.wps template are dynamically added by the run script.
+The run script does the following: 1) links the input 00Z ECMWF data in this run directory, 2) runs wgrib.exe to separate the grib1 data from the grib2 data, 3) creates the needed namelist.wps file, 4) runs ungrib.exe and if successful, 5) runs metgrid.exe.
+Note: The ECMWF data files contain both the grib1 data and the grib2 data. WPS (specifically ungrib.exe) won't be able to work with mixed data types and thus separating the grib1 data from the grib2 data is needed before runing ungrib.exe.
+
+2. WRF run: /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF
+The run script is: runreal_runwrf_realtime.sh
+The script that submits the run script in crontab is: submit_run_real_wrf.sh
+The namelist.input template is: namelist.input-realtime-bak
+The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
+The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
