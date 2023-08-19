@@ -15,3 +15,6 @@ A: GFS-driven WRF-Chem nested domains:
 
 ![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/43b4c1bf-a5d1-4cff-a0ed-c5e34d061f18)
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/f7f16b2b-6ee0-4b90-b385-b3e9236b83cb)
+
+![NCM_WRFChem_domain2_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/702e5e2c-0070-47c6-b824-2d4f2f5d580d)
+![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/7293e3b3-fed0-4fa8-9754-c752bbebe3f5)
