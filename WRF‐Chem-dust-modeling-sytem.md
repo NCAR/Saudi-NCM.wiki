@@ -1,0 +1,1 @@
+This is a brief description of the WRF-Chem model domains and the locations of the operational runs on Shaheen.
