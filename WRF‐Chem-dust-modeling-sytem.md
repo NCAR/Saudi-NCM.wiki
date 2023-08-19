@@ -30,3 +30,5 @@ B: ECMWF-driven WRF-Chem domain:
 ![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/2e813a36-1988-41e3-8269-9bf2bc8ea4c3)
 
 ## NCM WRF-Chem emissions
+
+![image](https://github.com/NCAR/Saudi-NCM/assets/43864416/1cb625f4-2142-46b8-a9b8-2787b6ebab36)
