@@ -52,3 +52,11 @@ The run script is: runwps_all_realtime.sh
 The script that submits the run script in crontab is: submit_run_wps.sh
 The namelist.wps template is: namelist-realtime.wps-bak
 The start date and the end date of the simulations in the namelist.wps template are dynamically added by the run script.
+The run script does the following: 1) creates the needed namelist.wps file, 2) links the input 00Z GFS files in this run directory, 3) runs ungrib.exe and if successful, 4) runs metgrid.exe.
+
+2. WRF run: /scratch/project/k1206/Dust_realtime/WRF00Z
+The run script is: runreal_runwrf_realtime.sh
+The script that submits the run script in crontab is: submit_run_real_wrf.sh
+The namelist.input template is: namelist.input-realtime-bak
+The start date and the end date of the simulations in the namelist.input template are dynamically added by the run script.
+The run script does the following: 1) backs up the previous run output, 2) creates the needed namelist.input file, 3) links the WPS created met_em files in this run directory, 4) runs real.exe and if successful, 5) runs wrf.exe.
