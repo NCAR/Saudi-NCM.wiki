@@ -14,5 +14,6 @@ A: GFS-driven WRF-Chem nested domains:
 3. Domain 2 at 6-km resolution:
 991 (East-West) x 601 (North-South)
 
-![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/7ed190ca-bbf8-421a-9784-c0e88143cdf5)
+![NCM_WRFChem_2domains_GFS](https://github.com/NCAR/Saudi-NCM/assets/43864416/9686e48a-4d1d-44eb-b858-fc39ce3087e1)
+
 
