@@ -8,8 +8,8 @@ A: GFS-driven WRF-Chem domain:
 1. Two domains:
 18km and 6km
 
-2. Domain 1
-292 (e-w) x 250 (n-s)
+2. Domain 1:
+397 (East-West) x 259 (North-South)
 
-2. Domain 2
-292 (e-w) x 250 (n-s)
+3. Domain 2:
+991 (East-West) x 601 (North-South)
