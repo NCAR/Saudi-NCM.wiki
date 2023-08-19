@@ -46,3 +46,9 @@ The background emissions data for OH (hydroxyl radical), H2O2 (hydrogen peroxide
 There are three operational WRF-Chem runs on Shaheen each day, driven by the GFS data at 00Z, GFS data at 12Z and ECMWF data at 00Z, respectively. The GFS data are available 90% of the time but the ECMWF data are not available most of the time. The locations of the operational WRF-Chem runs on Shaheen are described in the following.
 
 ### 00Z GFS-driven WRF-Chem run
+
+1. WPS run: /scratch/project/k1206/Dust_realtime/WPS00Z
+The run script is: runwps_all_realtime.sh
+The script that submits the run script in crontab is: submit_run_wps.sh
+The namelist.wps template is: namelist-realtime.wps-bak
+The start date and the end date of the simulations in the namelist.wps template are dynamically added by the run script.
