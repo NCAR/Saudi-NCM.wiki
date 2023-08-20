@@ -1,4 +1,4 @@
-### Below are some small tutorial ideas to get familiar with the system
+### Below are some small tutorial examples to get familiar with the system
 
 * Cron
   * crontab -l   : This will list the current crontab, only works on cdl2 and only for a specific user (if you are not on cdl2 use: ssh cdl2)
