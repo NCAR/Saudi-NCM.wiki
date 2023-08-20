@@ -1,3 +1,5 @@
+
+
 This is a brief description of the domain sizes and key physics parameters. The actual name lists are linked below
 
 
@@ -20,6 +22,6 @@ This is a brief description of the domain sizes and key physics parameters. The 
 
 
 ### NCM grid configuration images
-![Domain configuration](https://github.com/NCAR/Saudi-NCM/blob/master/d1_WRFgrids.gif)
+![WRF_Model_Domains](https://github.com/NCAR/Saudi-NCM/assets/29443112/d9269cf3-ad12-4cbb-be8f-a359180dd047)
 
 ![Domain 3](https://github.com/NCAR/Saudi-NCM/blob/master/d3_WRFgrids.gif)
