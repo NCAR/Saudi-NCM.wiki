@@ -1,6 +1,6 @@
-### Logs are found in a few different places
+### Logs are found in several locations:
 
-### **Data Ingest, Data distribution logs**
+### **Data Ingest, Data Distribution Logs**
 * /home/\<username\>/datlog
 
 ### **WRF logs**
