@@ -179,12 +179,15 @@ The 00Z ECMWF-driven WPS and WRF runs are launched at 19:30 LST and 20:00 LST, r
 The latest crontab file, crontab.file.use, is located under /project/k1206/Dust_realtime/crontab.files. The command to launch the crontab jobs is: "crontab crontab.file.use"
 
 ### Run time and nodes
-Each WPS run takes about 20 minutes to complete.
-The 00Z and 12Z GFS-driven WRF-Chem run takes about 8.5 hours to complete.
-The 00Z ECMWF-driven WRF-Chem run takes about 6.5 hours to complete.
+1. Each WPS run takes about 20 minutes to complete.
 
-Each WPS run uses 1 node.
-Each WRF run uses 30 nodes.
+2. The 00Z and 12Z GFS-driven WRF-Chem run takes about 8.5 hours to complete.
+
+3. The 00Z ECMWF-driven WRF-Chem run takes about 6.5 hours to complete.
+
+4. Each WPS run uses 1 node.
+
+5. Each WRF run uses 30 nodes.
 
 ## Troubleshooting model crashes
 
