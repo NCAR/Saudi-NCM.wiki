@@ -1,7 +1,7 @@
 ### Logs are found in a few different places
 
 ### **Data Ingest, Data distribution logs**
-* /home/<username>/datlog
+* /home/\<username\>/datlog
 
 ### **WRF logs**
 * /scratch/<username>/GMODJOBS/GWPME/logs/<-timestamp->
