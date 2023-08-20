@@ -145,21 +145,21 @@ The subsetted files are located under:
 
 ## Crontab entries for launching the operational WRF-Chem runs
 #!/bin/bash
-# Launch the 00Z GFS_driven WPS and WRF runs:
+### Launch the 00Z GFS_driven WPS and WRF runs:
 10 18 * * * sh /scratch/project/k1206/Dust_realtime/WPS00Z/submit_run_wps.sh
 
 #15 18 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_00.sh
 
 50 18 * * * sh /scratch/project/k1206/Dust_realtime/WRF00Z/submit_run_real_wrf.sh
 
-# Launch the 12Z GFS_driven WPS and WRF runs:
+### Launch the 12Z GFS_driven WPS and WRF runs:
 10 08 * * * sh /scratch/project/k1206/Dust_realtime/WPS12Z/submit_run_wps.sh
 
 #15 08 * * * sh /scratch/project/k1206/Dust_realtime/plots.GFS/submit_plot_12.sh 
 
 50 08 * * * sh /scratch/project/k1206/Dust_realtime/WRF12Z/submit_run_real_wrf.sh 
 
-# Launch the 00Z ECMWF_driven WPS and WRF runs:
+### Launch the 00Z ECMWF_driven WPS and WRF runs:
 30 19 * * * sh /scratch/project/k1206/Dust_realtime/WPS00Z.ECMWF/submit_run_wps.sh
 
 #35 19 * * * sh /scratch/project/k1206/Dust_realtime/plots.ECMWF/submit_plot_00.sh 
