@@ -1,13 +1,12 @@
-[Current crontab 1/1/2021](https://github.com/NCAR/GAMEP/blob/master/home/cron/crontab.now)
+[Current crontab 08/20/2023](https://github.com/NCAR/GAMEP/blob/master/home/cron/crontab.now)
 
 The crontab on shaheen only exists on the interactive node cdl2 and should not be installed anywhere else
 
-Crontab on shaheen is unfortunately in Saudi time (GMT+3) so any timing you want to do in UTC needs to add three hours
-i.e. we usually start cycles at 0Z, 6Z, 12Z and 18Z which will show up in the crontab as 3,9,15,21
+Crontab time installed on shaheen uses local time (GMT+3) so any model operations needs to be set in UTC.  Therefore, three (3) hours need to be added to crontab configuration (e.g., cycles start at 0 UTC, 6 UTC, 12 UTC, and 18 UTC which will be configured in crontab as 3,9,15,21)
 
 Individual entries
 * 30 4,10,16,22 * * * /home/x_fisherh/datbin/ingest/downloadGFS.py 7 gfs4 >& /home/x_fisherh/datlog/get_gfs4.py_output
-  * downloads GFS4 (.5 degree) 
+  * downloads GFS4 (0.5 degree; 0.25 degree GFS products too large to be used with the current bandwidth limitations) 
   * The script is /home/x_fisherh/datbin/ingest/downloadGFS.py
   * The log file is /home/x_fisherh/datlog/get_gfs4.py_output
   * The files end up in /lustre/project/k1206/datainput/gfs4
@@ -19,7 +18,7 @@ Individual entries
   * **Downloads MADIS files**
 
 * 56 * * * * /usr/bin/date > /lustre/project/k1206/x_fisherh/crontab.check
-  * **Writes a file every hour so you can check to see if crontab is running**
+  * **Writes a file every hour so checks can be made to see if crontab is running**
 
 * 30 10 * * * /lustre/project/k1206/x_fisherh/datbin/ingest/getecmwf >& /lustre/project/k1206/x_fisherh/datlog/get_ecmwf.log
   * **Downloads ECMWF data from a different NCM machine**
