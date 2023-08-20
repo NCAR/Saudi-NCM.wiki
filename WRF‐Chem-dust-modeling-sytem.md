@@ -143,6 +143,10 @@ The subsetted files are located under:
 2) 12Z GFS-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z/YYYYMMDD12.subset
 3) 00Z ECMWF-driven WRF-Chen run: /scratch/project/k1206/Dust_realtime/WRF00Z.ECMWF/YYYYMMDD00.subset
 
+File sizes are:
+Before subsetting: ~7.5 GB each file
+After subsetting: ~1.3 GB each file
+
 ## Crontab entries for launching the operational WRF-Chem runs
 #!/bin/bash
 
@@ -173,6 +177,14 @@ The 12Z GFS-driven WPS and WRF runs are launched at 08:10 LST and 08:50 LST, res
 The 00Z ECMWF-driven WPS and WRF runs are launched at 19:30 LST and 20:00 LST, respectively.
 
 The latest crontab file, crontab.file.use, is located under /project/k1206/Dust_realtime/crontab.files. The command to launch the crontab jobs is: "crontab crontab.file.use"
+
+### Run time and nodes
+Each WPS run takes about 20 minutes to complete.
+The 00Z and 12Z GFS-driven WRF-Chem run takes about 8.5 hours to complete.
+The 00Z ECMWF-driven WRF-Chem run takes about 6.5 hours to complete.
+
+Each WPS run uses 1 node.
+Each WRF run uses 30 nodes.
 
 ## Troubleshooting model crashes
 
