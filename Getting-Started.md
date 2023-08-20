@@ -1,11 +1,11 @@
 ### Below are some small tutorial ideas to get familiar with the system
 
 * Cron
-  * crontab -l   - This will list the current crontab, only works on cdl2 and only for a specific user
+  * crontab -l   : This will list the current crontab, only works on cdl2 and only for a specific user (if you are not on cdl2 use: ssh cdl2)
 * Code
   * cd /lustre/project/k1206/build_mm_released/wrfv3.8.1/cycle_code
   * ls
-  * There should be multiple directories EXECUTABLE_ARCHIVE is where the compiled code lives
+  * There should be multiple directories EXECUTABLE_ARCHIVE is where the compiled code is located
 * Logs
   * Logs in GMODJOBS
     * cd /lustre/project/k1206/x_fisherh/GMODJOBS/GWPME/logs
@@ -16,7 +16,7 @@
     * cd /scratch/x_fisherh/cycles/GWPME/GRM/<-timestamp->/WRF_F
     * less rsl.out.0000
     * This is a detailed log file when WRF is being run
-    * each rsl.out.* and rsl.error.* correspond to a different cpu
+    * each rsl.out.* and rsl.error.* correspond to a different CPU
     * rsl.out.0000 and rsl.error.0000 are the main log files
   * Logs in datlog
     * curl_madis.cron_output
