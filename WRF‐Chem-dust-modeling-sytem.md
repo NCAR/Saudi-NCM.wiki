@@ -169,3 +169,5 @@ The subsetted files are located under:
 The 00Z GFS-driven WPS and WRF runs are launched at 18:10 LST and 18:50 LST, respectively.
 The 12Z GFS-driven WPS and WRF runs are launched at 08:10 LST and 08:50 LST, respectively.
 The 00Z ECMWF-driven WPS and WRF runs are launched at 19:30 LST and 20:00 LST, respectively.
+
+The latest crontab file, crontab.file.use, is located under /project/k1206/Dust_realtime/crontab.files. The command to launch the crontab jobs is: "crontab crontab.file.use"
