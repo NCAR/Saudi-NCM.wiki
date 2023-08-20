@@ -180,4 +180,8 @@ The latest crontab file, crontab.file.use, is located under /project/k1206/Dust_
 2. The second common reason for the model crashes is the longer waiting time for the runs to start. The start date and the end date of each run are set dynamically in the run script and the start date should be the same day as the model run starts. If the waiting time is too long and the model run starts the next day then the model runs will crash. In this case, manually adjusting the namelist files and the runs could be restarted.
 3. The third common reason for the model crashes is related to model instability issue. If CFL error or imbalance surface energy occurs, then the model run will be stopped. In this case, reducing the time step or choosing another PBL option or land surface model option for this run may work.
 
-Note: The GFS-driven and ECMWF-driven WRF-Chem runs can be set to run out to longer than 5 or 6 days, for example, 10 days, as long as the input GFS data and ECMWF data are available.
+During each system maintenance of Shaheen, the crontab jobs are stopped and removed. It is important to restart the crontab jobs after each system maintenance by doing the following:
+1) cd /project/k1206/Dust_realtime/crontab.files
+2) crontab crontab.file.use
+
+Note: The GFS-driven and ECMWF-driven WRF-Chem runs can be set to run out to longer than 5 or 6 days, for example, 10 days, as long as the input GFS data and ECMWF data are available for that long period.
