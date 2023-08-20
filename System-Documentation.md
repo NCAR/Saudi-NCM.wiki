@@ -1,4 +1,4 @@
-## This is a description of the NCM system currently running on Shaheen
+## This is a description of the NCM forecast system currently running on Shaheen
   * ## [Getting Started](https://github.com/NCAR/Saudi-NCM/wiki/Getting-Started)
   * ## Operational Cluster 
     * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
@@ -7,12 +7,12 @@
       * squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k1206
   * ## [Directories](https://github.com/NCAR/Saudi-NCM/wiki/Directories)
   * ## [Data Flow Diagram](https://github.com/NCAR/Saudi-NCM/wiki/Data-Flow-Diagram)
-  * ## [Domain Sizes and physics parameters](https://github.com/NCAR/Saudi-NCM/wiki/Model-Configuration)
+  * ## [Domain Sizes and Physics Parameters](https://github.com/NCAR/Saudi-NCM/wiki/Model-Configuration)
   * ## Parts of the system
     * ### [Input Data](https://github.com/NCAR/Saudi-NCM/wiki/Input-Data)
-    * ### [Cycles directory](https://github.com/NCAR/Saudi-NCM/wiki/Cycles)
-    * ### [Distribution directory](https://github.com/NCAR/Saudi-NCM/wiki/Data-Distribution)
-    * ### [Web images directory](https://github.com/NCAR/Saudi-NCM/wiki/Web-Images)
+    * ### [Cycles Directory](https://github.com/NCAR/Saudi-NCM/wiki/Cycles)
+    * ### [Distribution Directory](https://github.com/NCAR/Saudi-NCM/wiki/Data-Distribution)
+    * ### [Web images Directory](https://github.com/NCAR/Saudi-NCM/wiki/Web-Images)
     * ### [Logging](https://github.com/NCAR/Saudi-NCM/wiki/Logs)
     * ### [Crontab](https://github.com/NCAR/Saudi-NCM/wiki/Crontab)
   * ## [Mobile App](https://github.com/NCAR/Saudi-NCM/wiki/Mobile-App)
