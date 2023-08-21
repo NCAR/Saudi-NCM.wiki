@@ -31,7 +31,7 @@ squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k1206
 
 Add it to the crontab
 
-/scratch/project/k1206/dirname/jobname/logs/jobname.cronlog
+/scratch/project/k1206/\<name\>_test/\<job id\>/logs/\<job id\>.cronlog
 
 
 
