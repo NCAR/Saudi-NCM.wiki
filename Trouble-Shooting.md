@@ -20,3 +20,7 @@
 ## Model is only doing a 24 hour prediction
   * The model is probably failing and every cycle is a cold start
   * check the logs in /scratch/<username>/GMODJOBS/logs for errors
+
+## Check on the queue or status of a particular job
+  * sacct -l -j 32921593
+  * sacct
