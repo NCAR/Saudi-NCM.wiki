@@ -21,6 +21,7 @@ ln -s /scratch/project/k1206/\<name\>_test/logs .
 
 ln -s /scratch/project/k1206/\<name\>_test/tmp .
 
+**Change the job name and the directory your job id lives in**
 
 replace YOURJOBID in scripts/env_vars.csh  with <name of your job id>
 
