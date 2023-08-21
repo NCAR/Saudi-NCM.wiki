@@ -1,6 +1,6 @@
 
 
-This is a brief description of the domain sizes and key physics parameters. The actual name lists are linked below
+This is a brief description of the domain sizes and key physics parameters. The operational namelists are available in the links below.
 
 
 ## NCM WRF
