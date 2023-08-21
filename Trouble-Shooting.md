@@ -33,4 +33,5 @@ During each system maintenance of Shaheen, the crontab jobs are stopped and remo
 
 cd /project/k1206/Dust_realtime/crontab.files
 crontab crontab.file.use
-Note: The GFS-driven and ECMWF-driven WRF-Chem runs can be set to run out to longer than 5 or 6 days, for example, 10 days, as long as the inp
+Note: The GFS-driven and ECMWF-driven WRF-Chem runs can be set to run out to longer than 5 or 6 days, for example, 10 days, as long as the input GFS data and ECMWF data are available for that long period.
+
