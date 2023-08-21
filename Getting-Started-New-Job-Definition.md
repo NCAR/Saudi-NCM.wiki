@@ -23,6 +23,8 @@ cd scripts
 
 ./submitCycleMM.csh -c \<YYYYMMDDHH\> i.e. ./submitCycleMM.csh -c 2023082100
 
+squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k1206
+
 
 
 
