@@ -15,6 +15,10 @@ repalce YOURNEWDIRECTORY in scripts/env_vars.csh with \<name\>_test
 
 replace YOURJOBID in postprocinput.pl with <name of your job id>
 
+cd scripts
+
+./submitCycleMM.csh -c \<YYYYMMDDHH\> i.e. ./submitCycleMM.csh -c 2023082100
+
 
 
 
