@@ -10,7 +10,7 @@
 * Check to see if the input data is available
   * ls -l /lustre/project/k1206/datainput/gfs4
     * if the GFS data is not current check the logs for errors
-    * less /home/<username>/datlog/get_gfs4.py_output
+    * less /home/\<username\>/datlog/get_gfs4.py_output
 
 ## Model is running slow
   * Check the queue and see if the jobs are stacked up
@@ -19,7 +19,7 @@
 
 ## Model is only doing a 24 hour prediction
   * The model is probably failing and every cycle is a cold start
-  * check the logs in /scratch/<username>/GMODJOBS/logs for errors
+  * check the logs in /scratch/\<username\>/GMODJOBS/logs for errors
 
 ## Check on the queue or status of a particular job
   * sacct -l -j 32921593
