@@ -5,7 +5,7 @@
       * ls -l crontab.check
     * If it is not current try crontab -l
     * If that is blank - you need to re-install your crontab
-      * cd /home/<username>/cron
+      * cd /home/\<username\>/cron
       * crontab crontab.now
 * Check to see if the input data is available
   * ls -l /lustre/project/k1206/datainput/gfs4
