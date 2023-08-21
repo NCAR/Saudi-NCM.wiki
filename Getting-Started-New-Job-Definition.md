@@ -9,9 +9,9 @@ cp -r /lustre/project/k1206/x_fisherh/GMODJOBS/TEMPLATE .
 
 mv TEMPLATE \<name of your job id\>
 
-<h2> The reason we do this next section is that /scratch gets scrubbed and we don't want to lose our configuration files so we need to keep them in /lustre/project. However the compute nodes can only write to /scratch which is where the log files need to go <h2>
+**The reason we do this next section is that /scratch gets scrubbed and we don't want to lose our configuration files so we need to keep them in /lustre/project. However the compute nodes can only write to /scratch which is where the log files need to go**
 
-mkdir /scratch/project/k1206/\<name\>   **same name from step 2**
+mkdir /scratch/project/k1206/\<name\>_test   **same name from step 2**
 
 mkdir /scratch/project/k1206/\<name\>_test/logs
 
