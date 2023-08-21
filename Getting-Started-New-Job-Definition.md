@@ -34,6 +34,7 @@ Add it to the crontab
 vim crontab.now 
 
 SHELL = "/bin/bash"
+
 MAILTO=""
 
 
