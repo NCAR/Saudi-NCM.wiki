@@ -21,7 +21,7 @@ replace YOURJOBID in postprocinput.pl with \<name of your job id\>
 
 Create cycles directory
 
-mkdir /scratch/project/\<login name\>/cycles
+mkdir /scratch/project/k1206/\<login name\>/cycles
 
 cd scripts
 
