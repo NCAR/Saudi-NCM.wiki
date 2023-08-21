@@ -17,7 +17,7 @@ replace YOURJOBID in scripts/env_vars.csh  with <name of your job id>
 
 repalce YOURNEWDIRECTORY in scripts/env_vars.csh with \<name\>_test
 
-replace YOURJOBID in postprocinput.pl with <name of your job id>
+replace YOURJOBID in postprocinput.pl with \<name of your job id\>
 
 Create cycles directory
 
