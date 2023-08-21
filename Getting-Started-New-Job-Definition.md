@@ -29,7 +29,7 @@ cd scripts
 
 squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k1206
 
-Add it to the crontab
+Add the following lines to the crontab
 
 vim crontab.now 
 
@@ -37,8 +37,10 @@ SHELL = "/bin/bash"
 
 MAILTO=""
 
-
 40 3,9,15,21 * * * /bin/csh -c "/scratch/project/k1206/\<name\>_test/\<job id\>/scripts/submitCycleMM.csh -f /scratch/project/k1206/\<name\>_test/\<job id\>/scripts/env_vars.csh >& /scratch/project/k1206/\<name\>_test/\<job id\>/logs/\<job id\>.cronlog
+
+End editing
+
 
 crontab crontab.now
 
