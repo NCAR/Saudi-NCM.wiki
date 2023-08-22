@@ -4,6 +4,9 @@ cp -r /lustre/project/k1206/Dust_TEMPLATE/WPS12Z .
 
 cp -r /lustre/project/k1206/Dust_TEMPLATE/WRF12Z .
 
+
+***
+
 cd WPS12Z 
 
 edit submit_run_wps.sh
