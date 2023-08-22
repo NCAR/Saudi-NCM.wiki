@@ -70,6 +70,6 @@
   * ls 
   * cd WRF00Z
   * ls -l
-  * this is the running directory for the dust model - don't touch anything
+  * NOTE: This is the running directory for the dust model: Nothing in the directory should be changed.
 * web server?
 * data server?
