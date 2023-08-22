@@ -8,7 +8,7 @@
   * ## [Directories](https://github.com/NCAR/Saudi-NCM/wiki/Directories)
   * ## [Data Flow Diagram](https://github.com/NCAR/Saudi-NCM/wiki/Data-Flow-Diagram)
   * ## [Domain Sizes and Physics Parameters](https://github.com/NCAR/Saudi-NCM/wiki/Model-Configuration)
-  * ## Parts of the system
+  * ## Components of the system
     * ### [Input Data](https://github.com/NCAR/Saudi-NCM/wiki/Input-Data)
     * ### [Cycles Directory](https://github.com/NCAR/Saudi-NCM/wiki/Cycles)
     * ### [Distribution Directory](https://github.com/NCAR/Saudi-NCM/wiki/Data-Distribution)
