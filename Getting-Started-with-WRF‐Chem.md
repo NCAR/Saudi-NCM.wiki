@@ -27,7 +27,7 @@ change "cd /scratch/project/k1206/fisherh_test/WRF12Z" to your directory
 
 edit runreal_runwrf_realtime.sh
 
-**change all instances of fisherh_test to your directory in /scratch/project/k1206 **
+**change all instances of fisherh_test to your directory in /scratch/project/k1206**
 
 There should be 12 lines with fisherh_test in them
 
