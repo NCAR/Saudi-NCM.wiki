@@ -34,8 +34,10 @@ There should be 12 lines with fisherh_test in them
 wait for the WPS task to be done
 
 run submit_run_real_wrf.sh
+***
+***
 
-
+### The above steps can be repeated for WPS00Z+WRF00Z and WPS00Z.ECMWF+WRF00Z.ECMWF
 
 
 
