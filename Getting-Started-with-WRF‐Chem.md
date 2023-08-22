@@ -3,8 +3,6 @@ cd /scratch/project/k1206/"your test directory from WRF"  like cd /scratch/proje
 cp -r /lustre/project/k1206/Dust_TEMPLATE/WPS12Z .
 
 cp -r /lustre/project/k1206/Dust_TEMPLATE/WRF12Z .
-
-
 ***
 
 cd WPS12Z 
