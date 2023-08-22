@@ -17,6 +17,7 @@ edit runwps_all_realtime.sh
 change this line "cd /scratch/project/k1206/fisherh_test/WPS12Z"   to your directory
 
 run submit_run_wps.sh
+***
 
 cd ../WRF12Z
 
