@@ -1,10 +1,10 @@
 In the job definition directory there are a bunch of configuration files  
 The current job definition directory is /lustre/project/k1206/x_fisherh/GMODJOBS/GWPME  
 
-flexinput.job.pl
+* flexinput.job.pl
   * NUM_DOMS = 3   change this value to run a different number of domains
   * FCST_LENGTH = 72   change this value to run a different number of forecast hours
-flexinput_config.pl
+* flexinput_config.pl
   * DATA_ICBC_DIR = $DATADIR."/gfs4"   change this if you want to use gfs5 or gfs3
   * $ICBC_NAME_TEMPLATE = "CCYYMMDDHH_fh.FFFF_tl.press_gr.0p5deg.grib2"   if you change the above parameter you will need to make sure your file pattern matches the new data
 
