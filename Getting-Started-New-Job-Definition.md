@@ -5,7 +5,7 @@
 
 cd \<name\>_test  i.e. cd fisherh_test
 
-cp -r /lustre/project/k1206/x_fisherh/GMODJOBS/TEMPLATE .
+cp -r /lustre/project/k1206/job_TEMPLATE .
 
 mv TEMPLATE \<name of your job id\>
 
