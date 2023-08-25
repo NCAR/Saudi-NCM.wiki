@@ -2,6 +2,7 @@
 /lustre/project/k1206/datainput is where the input data for the WRF model is gathered.
 
 Subdirectories include:
+
 ecmwf  
 gfs4   
 madisDecoded  
