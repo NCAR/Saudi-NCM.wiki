@@ -1,7 +1,7 @@
 
-1. cd /scratch/project/k1206/
+cd /scratch/project/k1206/
 
-2. mkdir \<name\>_test
+mkdir \<name\>_test
 
 cd \<name\>_test  i.e. cd fisherh_test
 
