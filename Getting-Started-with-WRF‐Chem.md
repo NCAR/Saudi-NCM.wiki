@@ -45,7 +45,8 @@ cd plots.GFS
 edit subset_00.sh
 
 change "cd /scratch/project/k10082/ncm_ops/Dust_realtime/plots.GFS" to your plots.GFS directory
-change "mv *gif /scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z" to "mv *gif your directory"
+
+change "mv *gif /scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z" to "mv *gif \/your directory\/"
 
 edit subset_variables_D02_GFS00Z_realtime.ncl
 
