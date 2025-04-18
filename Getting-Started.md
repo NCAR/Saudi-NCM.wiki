@@ -1,7 +1,8 @@
 ### Below are some small tutorial examples to get familiar with the system
 
 * Cron
-  * crontab -l   : This will list the current crontab, only works on cdl2 and only for a specific user (if you are not on cdl2 use: ssh cdl2)
+  * crontab -l   : This will list the current crontab, only works on login5 and only for a specific user (if you are not on login5 use: ssh login5)
+  * crontab -e: This will allow you to add job entries in the crontab
 * Code
   * cd /lustre/project/k1206/build_mm_released/wrfv3.8.1/cycle_code
   * ls
