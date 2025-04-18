@@ -33,7 +33,7 @@
 * Images
   * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/web
   * ls -l
-  * cycles gifs
+  * cycles, gifs
   * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/web/cycles/<-timestamp->/gifs
 * Distrib
   * cd /scratch/project/k10082/ncm_ops/distrib/GWPME
@@ -44,7 +44,7 @@
   * ls -l
   * This holds all the configuration files for running wrf
   * cd scripts
-  * This holds the main scripts submitCycleMM.csh and coldstart.csh
+  * This holds the main script for cycling run submitCycleMM.csh, and for cold-start run coldstart.csh
   * cd namelists
   * These are where the wrf namelists are found
 * git
@@ -60,8 +60,8 @@
   * py4wrf
 * DUST model
   * cd /scratch/project/k10082/ncm_ops/Dust_realtime
-  * ls 
+  * ls -l
   * plots.ECMWF, plots.GFS, WPS00Z, WPS00Z.ECMWF, WPS12Z, WRF00Z, WRF00Z.ECMWF, WRF12Z
   * NOTE: They are the directories for running the dust (WRF-Chem) model driven by the 00Z GFS data, 12Z GFS data and 00Z ECMWF data and for subsetting the dust variables and for creating the dust plots
-* web server (will update later)
-* data server (will update later)
+* web server (will be updated later)
+* data server (will be updated later)
