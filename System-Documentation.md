@@ -1,4 +1,4 @@
-## This is a description of the NCM forecast system currently running on Shaheen
+## This is a description of the NCM WRF-RTFDDA and WRF-Chem forecast systems currently running on Shaheen
   * ## [Getting Started](https://github.com/NCAR/Saudi-NCM/wiki/Getting-Started)
   * ## Operational Cluster 
     * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
