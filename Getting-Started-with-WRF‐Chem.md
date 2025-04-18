@@ -64,7 +64,13 @@ edit plot_DUST_surface_00Z.ncl
 
 change "dir = \"/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z\"" to your directory
 
-**The above steps can be repeated for WPS00Z+WRF00Z and WPS00Z.ECMWF+WRF00Z.ECMWF**
+**The above steps can be repeated for WPS12Z+WRF12Z+plots.GFS and WPS00Z.ECMWF+WRF00Z.ECMWF+plots.ECMWF**
+
+**Note: extra steps for running WPS00Z.ECMWF**
+
+ECMWF data files contain both grib1 and grib2 data and WPS does not like mixed data.
+
+Extra steps are implemented to separate grib1 data from grib2 data using wgrib.exe.
 
 
 
