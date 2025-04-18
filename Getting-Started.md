@@ -1,12 +1,12 @@
 ### Below are some small tutorial examples to get familiar with the system
 
 * Cron
-  * crontab -l   : This will list the current crontab, only works on login5 and only for a specific user (if you are not on login5 use: ssh login5)
-  * crontab -e: This will allow you to add job entries in the crontab
+  * crontab -l   : This will list the current crontab; it only works on login5 and only for a specific user (if you are not on login5 use: ssh login5)
+  * crontab -e   : This will allow you to add/remover/edit job entries in the crontab
 * Code
-  * cd /lustre/project/k1206/build_mm_released/wrfv3.8.1/cycle_code
+  * cd /scratch/project/k10082/build_mm_released/wrfv4.2.2/cycle_code
   * ls
-  * There should be multiple directories EXECUTABLE_ARCHIVE is where the compiled code is located
+  * There should be multiple directories and EXECUTABLE_ARCHIVE is where the compiled code is located
 * Logs
   * Logs in GMODJOBS
     * cd /lustre/project/k1206/x_fisherh/GMODJOBS/GWPME/logs
