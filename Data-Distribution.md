@@ -13,7 +13,8 @@
   * gifs contain directories labeled with an hour time stamp containing the most recent images for that forecast hour
 
 ### Dust images: /scratch/project/k10082/ncm_ops/Dust_realtime
-* DUST_plots contain a list of timestamps containing the dust plots for that cycle
+* DUST_plots contain a list of timestamps containing the dust plots for that run cycle
+* Three kinds of dust plots are created: vertically integrated AOD at 600 nm, vertically integrated dust mass, dust concentration at surface
 * /scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z
 * ls -l
   * 2025040100.plots  2025040200.plots
