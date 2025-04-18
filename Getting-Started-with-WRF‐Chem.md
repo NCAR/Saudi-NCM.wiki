@@ -74,7 +74,7 @@ Extra steps are implemented to separate grib1 data from grib2 data using wgrib.e
 
 These steps are listed as below:
 
-for ff in `ls -1 P1D*001`
+for ff in \`ls -1 P1D*001\`
 
 do
 
