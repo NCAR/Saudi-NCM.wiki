@@ -51,6 +51,18 @@ edit subset_variables_D02_GFS00Z_realtime.ncl
 
 change "dir = \"/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z\"" to your directory
 
+edit plot_AOD_600nm_00Z.ncl 
+
+change "dir = \"/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z\"" to your directory
+
+edit plot_DUST_all_00Z.ncl
+
+change "dir = \"/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z\"" to your directory
+
+edit plot_DUST_surface_00Z.ncl
+
+change "dir = \"/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z\"" to your directory
+
 **The above steps can be repeated for WPS00Z+WRF00Z and WPS00Z.ECMWF+WRF00Z.ECMWF**
 
 
