@@ -68,9 +68,20 @@ change "dir = \"/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z\"" to your 
 
 **Note: extra steps for running WPS00Z.ECMWF**
 
-ECMWF data files contain both grib1 and grib2 data and WPS does not like mixed data.
+ECMWF files contain both grib1 and grib2 data and WPS does not like mixed data.
 
 Extra steps are implemented to separate grib1 data from grib2 data using wgrib.exe.
+
+These steps are listed as below:
+for ff in `ls -1 P1D*001`
+do
+echo ${ff}
+rm -f list.grib1
+./wgrib.exe -s ${ff} > list.grib1
+./wgrib.exe -i ${ff} -o ${ff}.grib1 -grib < list.grib1
+rm -f list.grib1
+done
+rm -f P1D*001
 
 
 
