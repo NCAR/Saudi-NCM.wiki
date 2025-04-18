@@ -3,7 +3,7 @@ cd /scratch/project/k10082
 
 mkdir \<name\>_test
 
-cd \<name\>_test  i.e. cd RTFDDA_test
+cd \<name\>_test  i.e. cd fisherh_test
 
 cp -r /scratch/project/k10082/ncm_ops/GMODJOBS .
 
@@ -13,7 +13,7 @@ cd \<name of your job id\>
 
 **Change the job name and the directory your job id lives in**
 
-replace GSJOBID in scripts/env_vars.csh  with <name of your job id>
+replace GSJOBID in scripts/env_vars.csh  with \<name of your job id\>
 
 replace BASE_DIR in scripts/env_vars.csh with \<name\>_test
 
