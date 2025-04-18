@@ -14,7 +14,7 @@
   * ls -l
     * WPS00Z  WRF00Z  WPS12Z  WRF12Z  WPS00Z.ECMWF  WRF00Z.ECMWF  plots.GFS  plots.ECMWF
     * WPS00Z: WPS runs for the 00Z GFS data
-    * WRF00Z: WRF-Chem runs for 00Z GFS data, forecast out to 10 days
+    * WRF00Z: WRF-Chem runs for the 00Z GFS data, forecast out to 10 days
     * WPS12Z: WPS runs for the 12Z GFS data
     * WRF12Z: WRF-Chem runs for the 12Z GFS data, forecast out to 10 days
     * plots.GFS: subset the dust variables and make dust plots for the GFS runs
