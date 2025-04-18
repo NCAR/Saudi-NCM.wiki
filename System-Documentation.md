@@ -1,5 +1,9 @@
 ## This is a description of the NCM WRF-RTFDDA and WRF-Chem forecast systems currently running on Shaheen
+
   * ## [Getting Started](https://github.com/NCAR/Saudi-NCM/wiki/Getting-Started)
+  * ## Model Version
+    * WRF-RTFDDA (Real Time Four-Dimensional Data Assimilation) system: Version 4.2.2
+    * WRF-Chem (Coupled WRF - Chemistry) system: Version 4.6.0
   * ## Operational Cluster 
     * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
     * shaheen.hpc.kaust.edu.sa
