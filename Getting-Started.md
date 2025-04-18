@@ -9,68 +9,59 @@
   * There should be multiple directories and EXECUTABLE_ARCHIVE is where the compiled code is located
 * Logs
   * Logs in GMODJOBS
-    * cd /lustre/project/k1206/x_fisherh/GMODJOBS/GWPME/logs
-    * cd <-timestamp-> i.e. 2022011500
+    * cd /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/logs
+    * cd <-timestamp-> i.e. 2025033106
     * less pre_f.log
     * this is all the output from the pre processing for WRF ungrib, metgrid, wrf_real
   * Logs in cycles/<-timestamp->
-    * cd /scratch/x_fisherh/cycles/GWPME/GRM/<-timestamp->/WRF_F
+    * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/<-timestamp->/WRF_F
     * less rsl.out.0000
     * This is a detailed log file when WRF is being run
     * each rsl.out.* and rsl.error.* correspond to a different CPU
     * rsl.out.0000 and rsl.error.0000 are the main log files
-  * Logs in datlog
-    * curl_madis.cron_output
-    * cycles_distrib.log
-    * dust_plots00Z.log
-    * dust_plots0Z.log
-    * dust_plots12Z.log
-    * get_ecmwf.log
-    * get_gfs4.py_output
-    * get_pmeobs.log
-    * get_sst083.cron_output
-    * grib_distrib.log
-    * grib_web_distrib.log
-    * images_web_distrib.log
-    * netcdf_distrib.log
-    * rsync2gamep.log
-    * wget_satRadiance.log
   * Logs in postprocs
-    * cd /scratch/x_fisherh/cycles/GWPME/GRM/postprocs/1
+    * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/postprocs/1
     * less output.log
     * this is the log for postprocessing 
 * Cycles
   * Look in a timestamp directory
-  * cd /scratch/x_fisherh/cycles/GWPME/GRM/2022011512
+  * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/2025033106
   * ls -l
 * Cycles/postprocs
-  * cd /scratch/x_fisherh/cycles/GWPME/GRM/postprocs
+  * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/postprocs
   * ls -l
+* Images
+  * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/web
+  * ls -l
+  * cycles gifs
+  * cd /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/web/cycles/<-timestamp->/gifs
 * Distrib
-  * cd /lustre/project/k1206/x_fisherh/distrib
+  * cd /scratch/project/k10082/ncm_ops/distrib/GWPME
   * ls -l
-  * cycles, gifs, grib, mobile_grib, netcdf, DUST_plots
+  * grib, mobile_grib, netcdf
 * GMODJOBS
-  * cd /lustre/project/k1206/x_fisherh/GMODJOBS/GWPME
+  * cd /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME
   * ls -l
   * This holds all the configuration files for running wrf
+  * cd scripts
+  * This holds the main scripts submitCycleMM.csh and coldstart.csh
   * cd namelists
-  * these are where the wrf namelists are found
+  * These are where the wrf namelists are found
 * git
   * https://github.com/NCAR/Saudi-NCM
   * the repository location
 * datbin
-  * cd /lustre/project/k1206/x_fisherh/datbin
+  * cd /project/k10082/ncm_ops/datbin
   * advance_cymdh.pl
   * archive
+  * distrib
   * ingest
-  * params
-  * scrub_files
+  * pull_products
+  * py4wrf
 * DUST model
-  * cd /lustre/project/k1206/Dust_realtime
+  * cd /scratch/project/k10082/ncm_ops/Dust_realtime
   * ls 
-  * cd WRF00Z
-  * ls -l
-  * NOTE: This is the running directory for the dust model: Nothing in the directory should be changed.
-* web server?
-* data server?
+  * plots.ECMWF, plots.GFS, WPS00Z, WPS00Z.ECMWF, WPS12Z, WRF00Z, WRF00Z.ECMWF, WRF12Z
+  * NOTE: They are the directories for running the dust (WRF-Chem) model driven by the 00Z GFS data, 12Z GFS data and 00Z ECMWF data and for subsetting the dust variables and for creating the dust plots
+* web server (will update later)
+* data server (will update later)
