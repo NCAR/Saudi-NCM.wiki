@@ -33,7 +33,7 @@ change all instances of /scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z to 
 
 edit submit_subset_00.sh
 
-change "cd /scratch/project/k10082/ncm_ops/Dust_realtime/plots.GFS" to your directory
+change "cd /scratch/project/k10082/ncm_ops/Dust_realtime/plots.GFS" to your plots.GFS directory
 
 wait for the WPS task to be done
 
