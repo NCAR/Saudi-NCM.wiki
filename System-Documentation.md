@@ -5,10 +5,10 @@
     * WRF-RTFDDA (Real Time Four-Dimensional Data Assimilation) system: Version 4.2.2
     * WRF-Chem (Coupled WRF - Chemistry) system: Version 4.6.0
   * ## Operational Cluster 
-    * [Shaheen](https://www.hpc.kaust.edu.sa/content/shaheen-ii)
-    * shaheen.hpc.kaust.edu.sa
+    * [Shaheen](https://www.hpc.kaust.edu.sa)
+    * login.hpc.kaust.edu.sa
     * Command to see the current shaheen queue
-      * squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k1206
+      * squeue -o "%.6a %.8A %.18E %25j %.5M %t %u %.4C" | grep k10082
   * ## [Directories](https://github.com/NCAR/Saudi-NCM/wiki/Directories)
   * ## [Data Flow Diagram](https://github.com/NCAR/Saudi-NCM/wiki/Data-Flow-Diagram)
   * ## [Domain Sizes and Physics Parameters](https://github.com/NCAR/Saudi-NCM/wiki/Model-Configuration)
