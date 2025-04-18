@@ -6,10 +6,12 @@
 * netcdf
   * netcdf contains timestamped directories containing the netcdf output files
 
-### images: /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM
+### WRF-RTFDDA images: /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM/web
 * cycles
   * cycles contain a list of timestamps containing all of the images for that cycle
-* DUST_plots
-  * DUST_plots contain a list of timestamps containing the dust plots for that cycle
 * gifs
   * gifs contain directories labeled with an hour time stamp containing the most recent images for that forecast hour
+
+### Dust images: /scratch/project/k10082/ncm_ops/Dust_realtime
+* DUST_plots
+  * DUST_plots contain a list of timestamps containing the dust plots for that cycle
