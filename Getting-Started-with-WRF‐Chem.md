@@ -29,7 +29,7 @@ change "cd /scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z" to your directo
 
 edit runreal_runwrf_realtime.sh
 
-change all instances of /scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z to your directory
+change all instances of "/scratch/project/k10082/ncm_ops/Dust_realtime/WRF00Z" to your directory
 
 edit submit_subset_00.sh
 
