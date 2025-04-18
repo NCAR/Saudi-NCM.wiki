@@ -3,7 +3,7 @@ cd /scratch/project/k10082
 
 mkdir \<name\>_test
 
-cd \<name\>_test  i.e. cd fisherh_test
+cd \<name\>_test  i.e. cd user_test
 
 cp -r /scratch/project/k10082/ncm_ops/GMODJOBS .
 
