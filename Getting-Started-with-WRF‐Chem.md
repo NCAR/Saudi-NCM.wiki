@@ -73,14 +73,23 @@ ECMWF files contain both grib1 and grib2 data and WPS does not like mixed data.
 Extra steps are implemented to separate grib1 data from grib2 data using wgrib.exe.
 
 These steps are listed as below:
+
 for ff in `ls -1 P1D*001`
+
 do
-echo ${ff}
+
+echo \${ff}
+
 rm -f list.grib1
-./wgrib.exe -s ${ff} > list.grib1
-./wgrib.exe -i ${ff} -o ${ff}.grib1 -grib < list.grib1
+
+./wgrib.exe -s \${ff} > list.grib1
+
+./wgrib.exe -i \${ff} -o \${ff}.grib1 -grib < list.grib1
+
 rm -f list.grib1
+
 done
+
 rm -f P1D*001
 
 
