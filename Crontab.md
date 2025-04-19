@@ -1,4 +1,4 @@
-[Current crontab 08/20/2023](https://github.com/NCAR/GAMEP/blob/master/home/cron/crontab.now)
+[Current crontab 04/06/2025](https://github.com/NCAR/GAMEP/blob/master/home/cron/crontab.now)
 
 The crontab on shaheen only exists on the interactive node login5 and should not be installed anywhere else
 
@@ -14,10 +14,11 @@ Individual entries
 * 56 * * * * /usr/bin/date > /project/k10082/ncm_ops/crontab.check
   * **Writes a file every hour so checks can be made to see if crontab is running**
 
-* Scrubbing data lines, each entry scrubs a different directory
-  * 10 0 * * *   /project/k10082/ncm_ops/bin/scrub 2 /project/k10082/ncm_ops/datainput/gfs4 >& /dev/null
-  * 10 1 * * *   /project/k10082/ncm_ops/bin/scrub -d 4 /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM
-  * 30 1 * * *   /project/k10082/ncm_ops/bin/scrub -d 1 /scratch/project/k10082/ncm_ops/distrib/GWPME
+
+* 10 0 * * *   /project/k10082/ncm_ops/bin/scrub 2 /project/k10082/ncm_ops/datainput/gfs4 >& /dev/null
+* 10 1 * * *   /project/k10082/ncm_ops/bin/scrub -d 4 /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM
+* 30 1 * * *   /project/k10082/ncm_ops/bin/scrub -d 1 /scratch/project/k10082/ncm_ops/distrib/GWPME
+  * **Scrubbing data lines, each entry scrubs a different directory**
 
 * 30 2,14 * * * /project/k10082/ncm_ops/distrib/push2webserver.sh >& /dev/null
   * **This pushes image files and mobile grib files to the web server**
