@@ -18,7 +18,7 @@ Individual entries
 * 10 0 * * *   /project/k10082/ncm_ops/bin/scrub 2 /project/k10082/ncm_ops/datainput/gfs4 >& /dev/null
 * 10 1 * * *   /project/k10082/ncm_ops/bin/scrub -d 4 /scratch/project/k10082/ncm_ops/cycles/GWPME/GRM
 * 30 1 * * *   /project/k10082/ncm_ops/bin/scrub -d 1 /scratch/project/k10082/ncm_ops/distrib/GWPME
-  * **Scrubbing data lines, each entry scrubs a different directory**
+  * **Scrubbing data files, each entry scrubs a different directory**
 
 * 30 2,14 * * * /project/k10082/ncm_ops/distrib/push2webserver.sh >& /dev/null
   * **This pushes image files and mobile grib files to the web server**
