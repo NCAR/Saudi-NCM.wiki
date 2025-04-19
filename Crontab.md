@@ -24,13 +24,13 @@ Individual entries
   * **This pushes image files and mobile grib files to the web server**
 
 * 40 3,9,15,21 * * * /bin/csh -c "/scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/scripts/submitCycleMM.csh -f /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/scripts/env_vars.csh >& /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/logs/GWPME.cronlog"
-  * **This is what starts the model running**
+  * **This is what starts the WRF-RTFDDA model cycling runs**
 
 * 16 21 * * 0 /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/scripts/coldstart.csh /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/scripts/env_vars.csh >& /scratch/project/k10082/ncm_ops/GMODJOBS/GWPME/logs/GWPME.coldstart
-  * **This does a cold start on the model once a week**
+  * **This does a cold start run of the WRF-RTFDDA model once a week**
 
 * 50 07 * * * csh /scratch/x_zhangy/datainput/gfs4/get_GFS_0p50_00Z.csh >&/scratch/x_zhangy/datainput/gfs4/get_GFS_0p50_00Z.info
-50 19 * * * csh /scratch/x_zhangy/datainput/gfs4/get_GFS_0p50_12Z.csh >&/scratch/x_zhangy/datainput/gfs4/get_GFS_0p50_12Z.info
+* 50 19 * * * csh /scratch/x_zhangy/datainput/gfs4/get_GFS_0p50_12Z.csh >&/scratch/x_zhangy/datainput/gfs4/get_GFS_0p50_12Z.info
   * **These download the 00Z and 12Z GFS data for running dust model. This way of downloading is faster than using downloadGFS.py so the dust model can be run earlier**
 
 * 30 08 * * * sh /scratch/x_zhangy/Dust_realtime/WPS00Z/submit_run_wps.sh
