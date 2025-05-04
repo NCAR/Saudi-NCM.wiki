@@ -5,4 +5,3 @@ The web images directory /scratch/x_fisherh/cycles/GWPME/GRM/web  contains all o
   * 2022011206  2022011218  2022011306  2022011318  2022011406  2022011418  2022011506
   * Each time stamp contains 72 hours of forecast images
 
-DO WE ADD DETAIL ON FILE TRANSFER TO THE WEBSERVER?
